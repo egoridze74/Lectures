@@ -1148,6 +1148,8 @@ semncnt
 semzcnt
 semget
 semop
+subcode
+subfield
 is
 in
 into
@@ -2760,6 +2762,7 @@ rkL
 rOP
 rFHN
 rtime
+rank
 glance
 great
 good
@@ -3423,6 +3426,7 @@ Soft
 Soy
 Statements
 Starvation
+Subfield
 Ruddock
 Relaxed
 Rowdy
@@ -3832,6 +3836,7 @@ mixing
 multiword
 master
 model
+mSG
 characters
 cute
 come
@@ -5569,6 +5574,7 @@ precise
 possibly
 probably
 pool
+pub
 lovely
 loaded
 library
@@ -6418,6 +6424,7 @@ kINo
 kav
 kVP
 kuninets
+ker
 job
 just
 joined
@@ -6974,6 +6981,9 @@ dad
 discuss
 deteriorate
 decline
+deg
+dim
+det
 Oy
 Ox
 Overall
